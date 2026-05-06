@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(book-analyzer)",
+      "Skill(bible-merger)",
+      "Skill(story-ideator)",
+      "Skill(perplexity-improver)",
+      "Skill(perplexity-improver:*)",
+      "Bash(uv run:*)",
+      "Bash(mkdir:*)",
+      "Bash(ln:*)",
+      "Bash(jq:*)",
+      "Bash(pandoc:*)"
+    ]
+  }
+}

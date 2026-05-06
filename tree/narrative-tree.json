@@ -1,0 +1,28 @@
+{
+  "version": "1",
+  "title": "",
+  "author": "",
+  "created_at": "",
+  "updated_at": "",
+  "root": "c0",
+  "canonical_path": ["c0"],
+  "nodes": {
+    "c0": {
+      "chapter": 0,
+      "branch_id": null,
+      "kind": "synopsis",
+      "parent": null,
+      "children": [],
+      "title": "Point de départ",
+      "canonical": true,
+      "file": null,
+      "tension": 0,
+      "register": null,
+      "card_played": null,
+      "hooks_opened": [],
+      "hooks_closed": [],
+      "achievements": [],
+      "created_at": ""
+    }
+  }
+}

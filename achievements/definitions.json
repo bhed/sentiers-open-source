@@ -1,0 +1,89 @@
+{
+  "version": "1",
+  "achievements": [
+    {
+      "id": "tchekhov-accompli",
+      "title": "Tchekhov accompli",
+      "icon": "🎯",
+      "description": "Un objet planté il y a 5 chapitres ou plus a tiré.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "hook-resolved",
+        "min_chapters_open": 5,
+        "tag": "tchekhov"
+      }
+    },
+    {
+      "id": "promesse-honoree",
+      "title": "Promesse honorée",
+      "icon": "🌀",
+      "description": "Un hook ouvert depuis 3 chapitres ou plus a été résolu sans bavure.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "hook-resolved",
+        "min_chapters_open": 3,
+        "tag": "*"
+      }
+    },
+    {
+      "id": "slow-burn",
+      "title": "Slow burn",
+      "icon": "🧊",
+      "description": "Sept chapitres consécutifs de tension croissante sans pic prématuré.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "tension-curve",
+        "consecutive_chapters": 7,
+        "monotonic": "increasing",
+        "max_delta_per_chapter": 12
+      }
+    },
+    {
+      "id": "inversion-reussie",
+      "title": "Inversion réussie",
+      "icon": "🪞",
+      "description": "Un personnage agit contre son trait dominant et c'est justifié par la diégèse.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "character-inversion",
+        "requires": ["character_trait_documented", "in-story_justification"]
+      }
+    },
+    {
+      "id": "anti-deus-ex-machina",
+      "title": "Anti deus ex machina",
+      "icon": "🔇",
+      "description": "Dix chapitres consécutifs sans intervention scénaristique forcée (résolution organique).",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "no-deus-ex-machina",
+        "consecutive_chapters": 10
+      }
+    },
+    {
+      "id": "holorime-place",
+      "title": "Holorime placé",
+      "icon": "📜",
+      "description": "Un calembour phonétique sophistiqué (holorime) a été intégré sans casser la diégèse.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "phonetic-pun",
+        "min_syllables": 4,
+        "diegetic_break_threshold": 0,
+        "language": "fr"
+      }
+    },
+    {
+      "id": "motif-tenu",
+      "title": "Motif tenu",
+      "icon": "🔁",
+      "description": "Un motif récurrent a été varié au moins trois fois dans le roman.",
+      "detector": "achievement-watcher",
+      "criteria": {
+        "type": "motif-repetition",
+        "min_occurrences": 3,
+        "must_vary": true
+      }
+    }
+  ]
+}
